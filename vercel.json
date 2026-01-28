@@ -1,0 +1,20 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/about", "destination": "/about/", "permanent": true },
+    { "source": "/programs", "destination": "/programs/", "permanent": true },
+    { "source": "/amenities", "destination": "/amenities/", "permanent": true },
+    { "source": "/contact", "destination": "/contact/", "permanent": true },
+    { "source": "/donate", "destination": "/donate/", "permanent": true },
+
+    { "source": "/about/bal-ashram-and-amrit-yoga", "destination": "/about/bal-ashram-and-amrit-yoga/", "permanent": true },
+    { "source": "/about/aghor-foundation", "destination": "/about/aghor-foundation/", "permanent": true },
+    { "source": "/about/amrit-sagar-holistic-farm", "destination": "/about/amrit-sagar-holistic-farm/", "permanent": true },
+    { "source": "/about/our-team", "destination": "/about/our-team/", "permanent": true },
+
+    { "source": "/programs/day-visit", "destination": "/programs/day-visit/", "permanent": true },
+    { "source": "/programs/retreats", "destination": "/programs/retreats/", "permanent": true },
+    { "source": "/programs/treatments", "destination": "/programs/treatments/", "permanent": true },
+    { "source": "/programs/yoga", "destination": "/programs/yoga/", "permanent": true }
+  ]
+}
